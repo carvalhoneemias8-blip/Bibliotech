@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibliotech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">
+        <img src="assets/logo.png" alt="Bibliotech logo" />
+      </div>
+
+      <nav class="menu">
+        <a href="#">Books</a>
+        <a href="#">Digital Collection</a>
+        <a href="#">Events</a>
+        <a href="#">Services</a>
+        <a href="#">About Us</a>
+      </nav>
+
+      <a href="#" class="btn btn-login">Member Login</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>
+        Your gateway to <br />
+        <span>knowledge</span> and discovery.
+      </h1>
+      <p>
+        Access millions of books, journals, and digital media from anywhere.
+      </p>
+
+      <div class="search-box">
+        <div class="search-input">
+          <span class="search-icon">⌕</span>
+          <input
+            type="text"
+            placeholder="Search the catalog, authors, or ISBN..."
+          />
+        </div>
+        <button class="btn btn-search">Explore Collection</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section class="arrivals section-white">
+    <div class="container">
+      <div class="section-top">
+        <h2>New Arrivals</h2>
+        <a href="#" class="view-link">View All <span>›</span></a>
+      </div>
+
+      <div class="books-grid">
+        <article class="book-card">
+          <div class="book-cover-wrap">
+            <img src="assets/a lei de atraçao.webp" alt="A Lei da Atração" />
+          </div>
+          <div class="book-info">
+            <h3>A Lei da Atração</h3>
+            <p>Michael J. Losier</p>
+            <button>Borrow</button>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover-wrap">
+            <img src="assets/davinci.jpg" alt="O Código da Vince" />
+          </div>
+          <div class="book-info">
+            <h3>O Código da Vince</h3>
+            <p>Dan Brown</p>
+            <button>Borrow</button>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover-wrap">
+            <img src="assets/corinthians.png" alt="Todo Poderoso Timão" />
+          </div>
+          <div class="book-info">
+            <h3>Todo Poderoso Timão</h3>
+            <p>Ziraldo</p>
+            <button>Borrow</button>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <div class="book-cover-wrap">
+            <img src="assets/pequeno principe.webp" alt=" O Pequeno Principe " />
+          </div>
+          <div class="book-info">
+            <h3>O Pequeno Principe</h3>
+            <p>Antoine de Saint-Exupéry</p>
+            <button>Borrow</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="events">
+    <div class="container">
+      <div class="events-headline">
+        <div>
+          <span class="mini-title">STAY CONNECTED</span>
+          <h2>Upcoming Events</h2>
+        </div>
+
+        <a href="#" class="btn btn-calendar">See Full Calendar</a>
+      </div>
+
+      <div class="events-grid">
+        <article class="event-card">
+          <div class="event-date">
+            <strong>14</strong>
+            <span>OCT</span>
+          </div>
+          <div class="event-content">
+            <h3>Afternoon Book Club</h3>
+            <p>
+              Discussing “Tomorrow, and Tomorrow, and Tomorrow” in the Garden Room.
+            </p>
+            <a href="#">Register <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-date">
+            <strong>18</strong>
+            <span>OCT</span>
+          </div>
+          <div class="event-content">
+            <h3>Children’s Storytime</h3>
+            <p>
+              Interactive reading and craft session for ages 3 to 7. All parents welcome.
+            </p>
+            <a href="#">Register <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <div class="event-date">
+            <strong>22</strong>
+            <span>OCT</span>
+          </div>
+          <div class="event-content">
+            <h3>Author Talk: J.L. Rivers</h3>
+            <p>
+              An evening of mystery and literary discussion with the award-winning thriller writer.
+            </p>
+            <a href="#">Register <span>→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HELP -->
+  <section class="help">
+    <div class="container help-content">
+      <h2>How We Can Help</h2>
+      <p class="help-subtitle">
+        Beyond books, Bibliotech provides modern tools and support to empower your learning journey.
+      </p>
+
+      <div class="help-grid">
+        <article class="help-card">
+          <div class="help-icon">▣</div>
+          <h3>Digital Rentals</h3>
+          <p>
+            Borrow eBooks, audiobooks, and streaming media directly to your devices with the Libby app.
+          </p>
+        </article>
+
+        <article class="help-card">
+          <div class="help-icon">▥</div>
+          <h3>Study Rooms</h3>
+          <p>
+            Book private rooms for collaborative projects or quiet focus, equipped with screens and Wi-Fi.
+          </p>
+        </article>
+
+        <article class="help-card">
+          <div class="help-icon">◉</div>
+          <h3>Research Help</h3>
+          <p>
+            One-on-one sessions with our librarians to help you navigate academic databases and archives.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logoWrapper">
+           <div class="logoContainer">
+              <img src="assets/logo.png" alt="Bibliotech logo" class="logoFinal"/>
+            </div>
+            <h4 >BIBLIOTECH </h4>          
+          </div>
+        <p>
+          Modernizing the way we access knowledge. Join our community and
+          explore the boundless worlds within pages.
+        </p>
+
+        <div class="socials">
+          <a href="#">f</a>
+          <a href="#">◎</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>123 Library Way, Knowledge City</li>
+          <li>(555) 123-4567</li>
+          <li>hello@bibliotech.lib</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hours of Operation</h4>
+        <ul>
+          <li>Mon - Fri <span>8am - 9pm</span></li>
+          <li>Saturday <span>10am - 6pm</span></li>
+          <li>Sunday <span>12pm - 5pm</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Renew Books</a></li>
+          <li><a href="#">Donate</a></li>
+          <li><a href="#">Volunteering</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Bibliotech Public Library. All rights reserved. Built for the community.</p>
+    </div>
+  </footer>
+</body>
+</html>
